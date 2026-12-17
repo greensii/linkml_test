@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier
+_commit: v0.5.0
+_src_path: https://github.com/linkml/linkml-project-copier
+add_example: true
+copyright_year: '2026'
+email: greensi@lbl.gov
+existing_license_file: ''
+full_name: Sharon Greenblum
+gh_action_docs_preview: true
+gh_action_pypi: true
+github_org: greensii
+license: Apache-2.0
+project_description: This is a test. This is only a test.
+project_name: my-linkml-test
+project_slug: my_linkml_test
+
